@@ -19,7 +19,7 @@ body{
     padding: 40px 20px;
     background: var(--bg);
     color: var(--text);
-    font: 15px/1.7 monospace;
+    font: 16px/1.7 Geist Mono;
 }
 
 main{
@@ -55,7 +55,8 @@ form{
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin: 24px 0;
+    /* margin: 24px 0; */
+    margin: 8px 0 24px;
 }
 .cmd{
     color: var(--accent);
@@ -69,6 +70,7 @@ input{
     outline: none;
     border-bottom: 1px solid var(--border-b);
     color: var(--text-2);
+    caret-color: var(--accent);
     font: inherit;
 }
 
@@ -92,7 +94,7 @@ button:hover{
     background: var(--hover-b);
 }
 
-#output p { white-space: pre-wrap; }
+#output p { white-space: pre-wrap; margin:4px 0; }
 
 .socials{
     display: flex; 
